@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Golf Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2>LE GOLF.</h2>
+
+        <button id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+
+        <nav id="nav">
+            <a href="#accueil">Accueil</a>
+            <a href="#menu">Notre menu</a>
+            <a href="#apropos">À propos</a>
+            <a href="#reservation">Réservation</a>
+        </nav>
+    </header>
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="hero">
+        <div>
+            <h1>Bienvenue au Golf </h1>
+            <p>Découvrez une cuisine délicieuse et une expérience unique.</p>
+            <a href="#menu" class="btn">Découvrir notre menu</a>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+        <h2>Notre Menu</h2>
+        <p class="description">Découvrez nos spécialités.</p>
+
+        <div class="menu-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600" alt="Pâtes">
+                <h3>Pâtes crémeuses</h3>
+                <p>Pâtes fraîches avec sauce crémeuse.</p>
+                <strong>24 TND</strong>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600" alt="Salade">
+                <h3>Salade fraîche</h3>
+                <p>Légumes frais et sauce maison.</p>
+                <strong>18 TND</strong>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="Pizza">
+                <h3>Pizza maison</h3>
+                <p>Tomate, mozzarella et basilic.</p>
+                <strong>22 TND</strong>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- A PROPOS -->
+    <section id="apropos" class="about">
+        <h2>À propos de nous</h2>
+        <p>
+            Le golf  est un restaurant chaleureux qui propose
+            une cuisine maison préparée avec des produits frais.
+            Notre objectif est de vous offrir un moment agréable.
+        </p>
+    </section>
+
+    <!-- RESERVATION -->
+    <section id="reservation">
+        <h2>Réserver une table</h2>
+
+        <form id="reservation-form">
+
+            <label for="nom">Votre nom :</label>
+            <input type="text" id="nom" placeholder="Votre nom">
+
+            <label for="date">Date :</label>
+            <input type="date" id="date">
+
+            <label for="personnes">Nombre de personnes :</label>
+            <select id="personnes">
+                <option value="">Choisir</option>
+                <option value="1">1 personne</option>
+                <option value="2">2 personnes</option>
+                <option value="3">3 personnes</option>
+                <option value="4">4 personnes</option>
+                <option value="5">5 personnes</option>
+                <option value="6">6 personnes</option>
+            </select>
+
+            <button type="submit" class="btn">Réserver</button>
+
+            <p id="message"></p>
+
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>LE GOLF.</h3>
+        <p>Bizerte, Tunisie</p>
+        <p>Ouvert du mardi au dimanche : 12h - 23h</p>
+        <p>© 2026 Le golf  Restaurant</p>
+    </footer>
+
+    <p style="text-align:center;padding:15px"><a href="../index.html" style="color:inherit">Retour à l'accueil</a></p>
+
+</body>
+</html>

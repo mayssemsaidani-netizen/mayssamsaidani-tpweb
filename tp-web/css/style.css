@@ -1,0 +1,5 @@
+body{font-family:Arial,sans-serif;background:#f3f2fa;color:#252145;margin:0;padding:50px 20px}
+main{max-width:520px;margin:auto}
+ul{list-style:none;padding:0}
+a{display:block;padding:16px 4px;border-bottom:1px solid #cfcbe6;color:#4b3f9e;font-size:19px;text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
